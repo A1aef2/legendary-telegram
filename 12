@@ -1,0 +1,7 @@
+echo "# My-ruby-img-rail-tronbot" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/A1aef2/My-ruby-img-rail-tronbot.git
+git push -u origin main
